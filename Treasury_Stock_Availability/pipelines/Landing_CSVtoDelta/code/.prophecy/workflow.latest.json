@@ -1,0 +1,527 @@
+{
+  "metainfo" : {
+    "migrationVersions" : {
+      "gemBuilderVersion" : "v1"
+    },
+    "functions" : {
+      "businessRules" : {
+        "rules" : [ ],
+        "sharedRules" : [ ]
+      }
+    },
+    "codeGenConfiguration" : {
+      "editableConfig" : true,
+      "plibVersion" : {
+        "mavenVersion" : "8.1.4",
+        "pyPiVersion" : "1.9.14"
+      }
+    },
+    "id" : "1",
+    "uri" : "pipelines/Landing_CSVtoDelta",
+    "pipelineSettingsInfo" : {
+      "applicationName" : "Landing_CSVtoDelta",
+      "hasApplication" : true
+    },
+    "language" : "python",
+    "fabricId" : "17611",
+    "frontEndLanguage" : "sql",
+    "mode" : "batch",
+    "udfs" : {
+      "language" : "python",
+      "udfs" : [ ],
+      "functionPackageName" : "pocwestpac.treasurystockavailability.functions",
+      "sharedFunctionPackageNames" : [ "prophecy.spark_basic.functions", "prophecy.warehouse.functions", "westpacbusiness.rulesettreasurystockavailability.functions" ]
+    },
+    "udafs" : {
+      "language" : "python",
+      "code" : ""
+    },
+    "configuration" : {
+      "common" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "oldCommon" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "fabrics" : { },
+      "instances" : { },
+      "selected" : "default",
+      "nonEditable" : [ ],
+      "isSubscribedPipelineWithPipelineConfigs" : false
+    },
+    "sparkConf" : [ ],
+    "hadoopConf" : [ ],
+    "codeMode" : "sparse",
+    "buildSystem" : "maven",
+    "externalDependencies" : [ ],
+    "dependentProjectExternalDependencies" : [ {
+      "projectUID" : "12654",
+      "projectName" : "ProphecySparkBasicsPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12655",
+      "projectName" : "ProphecyWarehousePython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "27998",
+      "projectName" : "Ruleset_TreasuryStockAvailability",
+      "externalDependencies" : [ {
+        "type" : "plibMaven",
+        "modifiedAt" : "2024-05-23T11:53:46.839099Z",
+        "name" : "plibMaven",
+        "version" : "7.1.100",
+        "id" : "1628529435",
+        "createdAt" : "2024-05-23T11:53:46.839099Z"
+      }, {
+        "type" : "plibPypi",
+        "modifiedAt" : "2024-05-23T11:53:46.839099Z",
+        "name" : "plibPypi",
+        "version" : "1.8.23",
+        "id" : "1225465421",
+        "createdAt" : "2024-05-23T11:53:46.839099Z"
+      } ]
+    } ],
+    "isImported" : false,
+    "interimMode" : "Full",
+    "interimModeEnabled" : true,
+    "visualCodeInterimMode" : "Disabled",
+    "recordsLimit" : {
+      "enabled" : false,
+      "value" : 1000
+    },
+    "topLevelPackage" : "landing_csvtodelta",
+    "configurationVersion" : "v2"
+  },
+  "connections" : [ {
+    "id" : "T4gDNkZejbjMhEwphG0ck$$Ho-6QINaCZKhvGpvpk2uf",
+    "source" : "qW975wb4_hlCb63c3-so2$$UxtT4DJ-WFxjkccXiygWv",
+    "sourcePort" : "dm5EE3Aolk6VEFdIFNQ7Q$$UlkEEuHiD2lvS7fNhIg6E",
+    "target" : "OCJyiDABuI3IEUTu9CgAD$$rYtfi8fassZz8ypYcF474",
+    "targetPort" : "77iZovh3mnS0nO9U9UNRf$$-tCCofuGUykKws0ujuJMY"
+  }, {
+    "id" : "HUAT1zanz9zdEmP02vhb0$$pxZrPyxwHIbh5tEfOQdli",
+    "source" : "Nr_xTiDS8wEhRGHgYyOkv$$0_4hFQfNTgm9doaV2I8D5",
+    "sourcePort" : "7GJHfL_6pqBUOlFoTuidK$$dNlDbxsnX_YV8j8UsbW8U",
+    "target" : "MGVkEFwBk2c4Vm_pX6x9s$$kaRNahGYm0Ap1ghAn3e-W",
+    "targetPort" : "hWpEMYESmM0cgDOD2Dk68$$fVynzIs_w730-Rk-gGDR2"
+  }, {
+    "id" : "xGbfnuAdhCWghWbollMqv$$5GKMti1uapWuPmH0EQET6",
+    "source" : "ja4HCEOJQ_lPtWkm94Mtr$$ITlQAQ55NGSZALKCBuSxB",
+    "sourcePort" : "WyzrwZxmYPpuykzRGdXZw$$TOZTkqSqoMiy66Pgff_u7",
+    "target" : "udqaPO8uBsbbJtxMneRKG$$qspRqa7dPsC35OvyK_mAt",
+    "targetPort" : "3SInhFbo7F9xjj1OxOscm$$RHdKbbhnvxFY-8mij3mIn"
+  } ],
+  "processes" : {
+    "OCJyiDABuI3IEUTu9CgAD$$rYtfi8fassZz8ypYcF474" : {
+      "id" : "OCJyiDABuI3IEUTu9CgAD$$rYtfi8fassZz8ypYcF474",
+      "component" : "Target",
+      "metadata" : {
+        "label" : "L0_raw_trade_file_1",
+        "slug" : "L0_raw_trade_file_1",
+        "x" : -600,
+        "y" : -360,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "77iZovh3mnS0nO9U9UNRf$$-tCCofuGUykKws0ujuJMY",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "location",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "counterparty_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "face_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trader_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "settlement_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "buy_sell",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/L1_trade_file_1"
+      }
+    },
+    "MGVkEFwBk2c4Vm_pX6x9s$$kaRNahGYm0Ap1ghAn3e-W" : {
+      "id" : "MGVkEFwBk2c4Vm_pX6x9s$$kaRNahGYm0Ap1ghAn3e-W",
+      "component" : "Target",
+      "metadata" : {
+        "label" : "L0_raw_trade_file_2",
+        "slug" : "L0_raw_trade_file_2",
+        "x" : -600,
+        "y" : -140,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "hWpEMYESmM0cgDOD2Dk68$$fVynzIs_w730-Rk-gGDR2",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/L1_trade_file_2"
+      }
+    },
+    "ja4HCEOJQ_lPtWkm94Mtr$$ITlQAQ55NGSZALKCBuSxB" : {
+      "id" : "ja4HCEOJQ_lPtWkm94Mtr$$ITlQAQ55NGSZALKCBuSxB",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "securities_list",
+        "slug" : "securities_list",
+        "x" : -960,
+        "y" : 60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "WyzrwZxmYPpuykzRGdXZw$$TOZTkqSqoMiy66Pgff_u7",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/securities_list"
+      }
+    },
+    "udqaPO8uBsbbJtxMneRKG$$qspRqa7dPsC35OvyK_mAt" : {
+      "id" : "udqaPO8uBsbbJtxMneRKG$$qspRqa7dPsC35OvyK_mAt",
+      "component" : "Target",
+      "metadata" : {
+        "label" : "L0_raw_securities_list",
+        "slug" : "L0_raw_securities_list",
+        "x" : -600,
+        "y" : 60,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "3SInhFbo7F9xjj1OxOscm$$RHdKbbhnvxFY-8mij3mIn",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "security_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "start_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "issuer_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/L1_securities_list"
+      }
+    },
+    "Nr_xTiDS8wEhRGHgYyOkv$$0_4hFQfNTgm9doaV2I8D5" : {
+      "id" : "Nr_xTiDS8wEhRGHgYyOkv$$0_4hFQfNTgm9doaV2I8D5",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "trade_file_2",
+        "slug" : "trade_file_2",
+        "x" : -960,
+        "y" : -140,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "7GJHfL_6pqBUOlFoTuidK$$dNlDbxsnX_YV8j8UsbW8U",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/trade_file_2"
+      }
+    },
+    "qW975wb4_hlCb63c3-so2$$UxtT4DJ-WFxjkccXiygWv" : {
+      "id" : "qW975wb4_hlCb63c3-so2$$UxtT4DJ-WFxjkccXiygWv",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "trade_file_1",
+        "slug" : "trade_file_1",
+        "x" : -960,
+        "y" : -360,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "dm5EE3Aolk6VEFdIFNQ7Q$$UlkEEuHiD2lvS7fNhIg6E",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/trade_file_1"
+      }
+    }
+  },
+  "ports" : {
+    "inputs" : [ ],
+    "outputs" : [ ],
+    "selectedInputFields" : [ ],
+    "isCustomOutputSchema" : false,
+    "autoUpdateOnRun" : false
+  }
+}

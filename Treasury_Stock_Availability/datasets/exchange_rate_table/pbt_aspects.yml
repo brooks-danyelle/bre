@@ -1,0 +1,32 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: Currency_1
+    type: string
+    nullable: true
+    metadata:
+      description: The first currency in the exchange rate pair
+      mappings: []
+      tags: []
+  - name: Currency_2
+    type: string
+    nullable: true
+    metadata:
+      description: The second currency in the exchange rate pair
+      mappings: []
+      tags: []
+  - name: Conversion_Rate
+    type: double
+    nullable: true
+    metadata:
+      description: The rate at which Currency_1 can be converted to Currency_2
+      mappings: []
+      tags: []
+  - name: Conversion_Rule
+    type: string
+    nullable: true
+    metadata:
+      description: The rule or method used for converting currency_1 to currency_2
+      mappings: []
+      tags: []

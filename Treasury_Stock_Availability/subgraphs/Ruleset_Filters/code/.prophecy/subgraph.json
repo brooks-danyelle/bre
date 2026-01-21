@@ -1,0 +1,188 @@
+{
+  "id" : "tL6Vo1g3TGca1UHs8kP38",
+  "component" : "Subgraph",
+  "metadata" : {
+    "label" : "",
+    "slug" : "",
+    "x" : 0,
+    "y" : 0,
+    "phase" : 0,
+    "cache" : false,
+    "detailedStats" : false,
+    "isImported" : false,
+    "configuration" : {
+      "common" : {
+        "type" : "record",
+        "fields" : [ ]
+      }
+    }
+  },
+  "ports" : {
+    "inputs" : [ {
+      "id" : "TSTki92Y8cxQ_0ukDPCrJ",
+      "slug" : "in0",
+      "isStreaming" : false
+    } ],
+    "outputs" : [ {
+      "id" : "l-CmxI53XNfRaCUrETQ4P",
+      "slug" : "out",
+      "isStreaming" : false
+    } ],
+    "selectedInputFields" : [ ],
+    "isCustomOutputSchema" : false,
+    "autoUpdateOnRun" : false
+  },
+  "properties" : {
+    "packageName" : "Ruleset_Filters"
+  },
+  "connections" : [ {
+    "id" : "qmh8Tw117OCGsmx3m0m0B",
+    "source" : "JIyRcjJ9Ew6ks1I5gEv7J",
+    "sourcePort" : "ij8ZGP-aJtYFccyRxDTn7",
+    "target" : "tIzXiUIKX7QdH6SVKXIKz",
+    "targetPort" : "ACsNvAgY30d5XwPAURtlu"
+  }, {
+    "id" : "hehFcBftTWm0aZwHgpn8u",
+    "source" : "tIzXiUIKX7QdH6SVKXIKz",
+    "sourcePort" : "Eyta8279X7FYBBCE5unVB",
+    "target" : "yumRgLDUVA7oekgak0Wsz",
+    "targetPort" : "WomI4Vl4s5kJCTFor9oMO"
+  }, {
+    "id" : "oHShDVCa1YrrWNJgoOXUj",
+    "source" : "tL6Vo1g3TGca1UHs8kP38",
+    "sourcePort" : "TSTki92Y8cxQ_0ukDPCrJ",
+    "target" : "JIyRcjJ9Ew6ks1I5gEv7J",
+    "targetPort" : "9_lzPcoptL_CGygGLpHD1"
+  }, {
+    "id" : "klYBGJOYT9Mv6I7mIiCsk",
+    "source" : "yumRgLDUVA7oekgak0Wsz",
+    "sourcePort" : "7eeWTZy7zui2R3iErJOhb",
+    "target" : "tL6Vo1g3TGca1UHs8kP38",
+    "targetPort" : "l-CmxI53XNfRaCUrETQ4P"
+  } ],
+  "processes" : {
+    "JIyRcjJ9Ew6ks1I5gEv7J" : {
+      "id" : "JIyRcjJ9Ew6ks1I5gEv7J",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "rule1_FilterIssuerType",
+        "slug" : "rule1_FilterIssuerType",
+        "x" : -100,
+        "y" : -360,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "filter issuer type to either 'GOV' or 'SEMI"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "9_lzPcoptL_CGygGLpHD1",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ {
+          "id" : "ij8ZGP-aJtYFccyRxDTn7",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "columnsSelector" : [ "9_lzPcoptL_CGygGLpHD1$$Enso8-cWaIEQ-julWE0db##ISSUER_TYPE" ],
+        "condition" : {
+          "format" : "sql",
+          "expression" : "issuer_type IN ('GOV', 'SEMI')"
+        }
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.28&projectSubscriptionProjectId=12654&path=gems/Filter",
+        "projectId" : "12654",
+        "projectName" : "ProphecySparkBasicsPython",
+        "version" : "0.2.28"
+      }
+    },
+    "tIzXiUIKX7QdH6SVKXIKz" : {
+      "id" : "tIzXiUIKX7QdH6SVKXIKz",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "rule2_FilterMaturityDate",
+        "slug" : "rule2_FilterMaturityDate",
+        "x" : 120,
+        "y" : -360,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Filter by maturity dates greater than or equal to today's date."
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "ACsNvAgY30d5XwPAURtlu",
+          "slug" : "gov_semi_issuers"
+        } ],
+        "outputs" : [ {
+          "id" : "Eyta8279X7FYBBCE5unVB",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "columnsSelector" : [ "ACsNvAgY30d5XwPAURtlu$$KKdl7vgxrx26oIiXaojpU##MATURITY_DATE" ],
+        "condition" : {
+          "format" : "sql",
+          "expression" : "MATURITY_DATE >= current_date()"
+        }
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.28&projectSubscriptionProjectId=12654&path=gems/Filter",
+        "projectId" : "12654",
+        "projectName" : "ProphecySparkBasicsPython",
+        "version" : "0.2.28"
+      }
+    },
+    "yumRgLDUVA7oekgak0Wsz" : {
+      "id" : "yumRgLDUVA7oekgak0Wsz",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "rule3_FilterCounterpartyName",
+        "slug" : "rule3_FilterCounterpartyName",
+        "x" : 360,
+        "y" : -360,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Only include extenral counterparties."
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "WomI4Vl4s5kJCTFor9oMO",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ {
+          "id" : "7eeWTZy7zui2R3iErJOhb",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "columnsSelector" : [ "WomI4Vl4s5kJCTFor9oMO$$N4mUkGXWxh2xzcKSJAQ-8##COUNTERPARTY_NAME" ],
+        "condition" : {
+          "format" : "sql",
+          "expression" : "contains(COUNTERPARTY_NAME, \"Ext\")"
+        }
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.28&projectSubscriptionProjectId=12654&path=gems/Filter",
+        "projectId" : "12654",
+        "projectName" : "ProphecySparkBasicsPython",
+        "version" : "0.2.28"
+      }
+    }
+  }
+}

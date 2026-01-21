@@ -1,0 +1,2304 @@
+{
+  "metainfo" : {
+    "migrationVersions" : {
+      "gemBuilderVersion" : "v1"
+    },
+    "functions" : {
+      "businessRules" : {
+        "rules" : [ ],
+        "sharedRules" : [ ]
+      }
+    },
+    "codeGenConfiguration" : {
+      "editableConfig" : true,
+      "plibVersion" : {
+        "mavenVersion" : "8.1.4",
+        "pyPiVersion" : "1.9.14"
+      }
+    },
+    "id" : "1",
+    "uri" : "pipelines/L1_treasury_stock_availability",
+    "pipelineSettingsInfo" : {
+      "applicationName" : "L1_treasury_stock_availability",
+      "hasApplication" : true
+    },
+    "language" : "python",
+    "fabricId" : "11613",
+    "frontEndLanguage" : "sql",
+    "mode" : "batch",
+    "udfs" : {
+      "language" : "python",
+      "udfs" : [ ],
+      "functionPackageName" : "pocwestpac.treasurystockavailability.functions",
+      "sharedFunctionPackageNames" : [ "prophecy.spark_basic.functions", "prophecy.warehouse.functions", "westpacbusiness.rulesettreasurystockavailability.functions" ]
+    },
+    "udafs" : {
+      "language" : "python",
+      "code" : ""
+    },
+    "configuration" : {
+      "common" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "oldCommon" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "fabrics" : { },
+      "instances" : { },
+      "selected" : "default",
+      "nonEditable" : [ ],
+      "isSubscribedPipelineWithPipelineConfigs" : false
+    },
+    "sparkConf" : [ ],
+    "hadoopConf" : [ ],
+    "codeMode" : "sparse",
+    "buildSystem" : "maven",
+    "externalDependencies" : [ ],
+    "dependentProjectExternalDependencies" : [ {
+      "projectUID" : "12654",
+      "projectName" : "ProphecySparkBasicsPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12655",
+      "projectName" : "ProphecyWarehousePython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "27998",
+      "projectName" : "Ruleset_TreasuryStockAvailability",
+      "externalDependencies" : [ {
+        "type" : "plibMaven",
+        "modifiedAt" : "2024-05-23T11:53:46.839099Z",
+        "name" : "plibMaven",
+        "version" : "7.1.100",
+        "id" : "1628529435",
+        "createdAt" : "2024-05-23T11:53:46.839099Z"
+      }, {
+        "type" : "plibPypi",
+        "modifiedAt" : "2024-05-23T11:53:46.839099Z",
+        "name" : "plibPypi",
+        "version" : "1.8.23",
+        "id" : "1225465421",
+        "createdAt" : "2024-05-23T11:53:46.839099Z"
+      } ]
+    } ],
+    "isImported" : false,
+    "interimMode" : "Full",
+    "interimModeEnabled" : true,
+    "visualCodeInterimMode" : "Disabled",
+    "recordsLimit" : {
+      "enabled" : false,
+      "value" : 1000
+    },
+    "topLevelPackage" : "l1_treasury_stock_availability",
+    "configurationVersion" : "v2"
+  },
+  "connections" : [ {
+    "id" : "8iVxopt_96h4R3PoiGP7k$$KRvLOoc3Ebq0IE6cW-UGu",
+    "source" : "tPylE7pb",
+    "sourcePort" : "Tt5CGY6L",
+    "target" : "E8e-JW8aKZ1JYzeibgi4e$$VR94zlSlGgyVyKfARGed8",
+    "targetPort" : "rai1ViHti3Z8WSmhfgGYI$$eLZdb7AM9s9sq10zWpPnu"
+  }, {
+    "id" : "efXnxLCo8M6MsvLp-UH8L$$suvpqCQl25TmlbSXGdiX7",
+    "source" : "E8e-JW8aKZ1JYzeibgi4e$$VR94zlSlGgyVyKfARGed8",
+    "sourcePort" : "npurcji0AcxXfCDTSbywm$$T3DYYIu4JlWP3kTWhAmnU",
+    "target" : "z_mx0QOi-tiGKc9NLO7fA$$NswaoJQ_eudbT9LNmFu22",
+    "targetPort" : "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv"
+  }, {
+    "id" : "wFIf6IcloX80KXYFcWKJv",
+    "source" : "yIXV9EKd_WZqK6LGK6VAj$$Huy8EqoPIamxKk4QJYKqL",
+    "sourcePort" : "I6XOrJRWcoHd82HjGyx0z$$iom5RJSrt6MTESLgfZLS9",
+    "target" : "E8e-JW8aKZ1JYzeibgi4e$$VR94zlSlGgyVyKfARGed8",
+    "targetPort" : "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS"
+  }, {
+    "id" : "Dcm8rtXQd4WePckG0QT-K$$YaifWazU8uDLPcFV7pLEd",
+    "source" : "dZfiAscbcg6Md7vmBkcmk$$YYKQWZr0APxMP5ZMNPISJ",
+    "sourcePort" : "ZB8i1vbOgomdOHFoE_WuB$$UPPhtsaV-aTEFgEmocCeB",
+    "target" : "tPylE7pb",
+    "targetPort" : "eXCJT9v8"
+  }, {
+    "id" : "lT28txOPp0PR-BYV-Euwq$$2WmdNNqhiTNMUAbd6jXm6",
+    "source" : "jPUvV2ExXOxE580rHEMJl$$Ug0ar8ydbK6bwXjqsr6bv",
+    "sourcePort" : "u4L-prD4PUEF-AUzrrapI$$8WHJRNuHak7KG2YqrGx5b",
+    "target" : "z_mx0QOi-tiGKc9NLO7fA$$NswaoJQ_eudbT9LNmFu22",
+    "targetPort" : "Qm1KVSYHa3XXFI3VLVB7a$$4G5yagR5qr2bfxrj45I0u"
+  }, {
+    "id" : "S0m3BsmCb-HpC8Xfr96qM$$dn2yCIPrZrJMj0P2DldE3",
+    "source" : "RImhSR6SBVcZxwsoGARqR$$SAFFipRacYAzm_xXSyEWp",
+    "sourcePort" : "ZWzGel4cr7V1ZR3yxSXrV$$mAVctoWuBcvqZQn6a2rCl",
+    "target" : "8NLq8ywuOZ2r0NMFIx94I$$cqoPXOQ9IUuZlWjEfyOLL",
+    "targetPort" : "3AwywKP1SDq4_M2u7bqY2$$f1AFK8sg3gLf_c6i0s8HG"
+  }, {
+    "id" : "g-cqw3PwKnxovLUkZ4kfq$$POAFo7q_H2pboiYcbu70e",
+    "source" : "z_mx0QOi-tiGKc9NLO7fA$$NswaoJQ_eudbT9LNmFu22",
+    "sourcePort" : "Xl58KsjP79IfLubZtLeWn$$ltD_ike_v2XWkuPh2DJ8P",
+    "target" : "2wl_stVlZFaD2vObu_6SR$$UuYH_NgVQTYPVc4X39BDf",
+    "targetPort" : "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N"
+  }, {
+    "id" : "uqG8Sl2LOpm1KmEyzEWCn$$vy1QhyP3Gdnq2SVjp3rzm",
+    "source" : "2wl_stVlZFaD2vObu_6SR$$UuYH_NgVQTYPVc4X39BDf",
+    "sourcePort" : "XhUmJtZFWLHFF83Df8htl$$QJGemYvyJgIkl83uj8JqT",
+    "target" : "ZRcZG0MyhO5W4-ekUnXSt$$IoR0P5Y0JeK4FD4iJqcnL",
+    "targetPort" : "1w8zoEK65GfeM3deqPpGD$$4TENEvt_r6oeZDQptxI4A"
+  }, {
+    "id" : "Mhp-fRU41sseopXzcY8zJ$$T-YsU3FszcCc9RxWyygK6",
+    "source" : "ZRcZG0MyhO5W4-ekUnXSt$$IoR0P5Y0JeK4FD4iJqcnL",
+    "sourcePort" : "lKCWyVb9xHpoU-YFDWQBI$$Js59nfM838JuESFDnCtLo",
+    "target" : "qQoh5EuKLAl-pdvMgqt7U$$LzUejwQlHoHg4iTPFUB7N",
+    "targetPort" : "F4GcbGO9Q5_y5j07Hrt-i$$KvSQn72HkvOoxsiaHP7tD"
+  } ],
+  "processes" : {
+    "E8e-JW8aKZ1JYzeibgi4e$$VR94zlSlGgyVyKfARGed8" : {
+      "id" : "E8e-JW8aKZ1JYzeibgi4e$$VR94zlSlGgyVyKfARGed8",
+      "component" : "Join",
+      "metadata" : {
+        "label" : "join_by_deal_id",
+        "slug" : "join_by_deal_id",
+        "x" : 420,
+        "y" : 220,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS",
+          "slug" : "trade_file_1",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "location",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "counterparty_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "face_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trader_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "settlement_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "buy_sell",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "rai1ViHti3Z8WSmhfgGYI$$eLZdb7AM9s9sq10zWpPnu",
+          "slug" : "trade_file_2",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "DEAL_ID",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "npurcji0AcxXfCDTSbywm$$T3DYYIu4JlWP3kTWhAmnU",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "conditions" : [ {
+          "alias" : "trade_file_2",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.deal_id = trade_file_2.DEAL_ID"
+          },
+          "joinType" : "inner"
+        } ],
+        "expressions" : [ {
+          "target" : "deal_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.deal_id"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "security_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.security_id"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "currency",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.currency"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "portfolio_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.portfolio_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "location",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.location"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "counterparty_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.counterparty_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "face_value",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.face_value"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "trader_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.trader_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "trade_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.trade_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "settlement_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.settlement_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "maturity_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.maturity_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "buy_sell",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.buy_sell"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "trade_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_1.trade_type"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "reval_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_2.reval_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "reval_value",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_file_2.reval_value"
+          },
+          "description" : "",
+          "_row_id" : null
+        } ],
+        "hints" : [ {
+          "id" : "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS",
+          "alias" : "trade_file_1",
+          "hintType" : "none",
+          "propagateColumns" : false
+        }, {
+          "id" : "rai1ViHti3Z8WSmhfgGYI$$eLZdb7AM9s9sq10zWpPnu",
+          "alias" : "trade_file_2",
+          "hintType" : "none",
+          "propagateColumns" : false
+        } ],
+        "allIn1" : null,
+        "activeTab" : "conditions",
+        "columnsSelector" : [ "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##deal_id", "rai1ViHti3Z8WSmhfgGYI$$eLZdb7AM9s9sq10zWpPnu##DEAL_ID", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##location", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##security_id", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##trade_date", "rai1ViHti3Z8WSmhfgGYI$$eLZdb7AM9s9sq10zWpPnu##reval_value", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##currency", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##buy_sell", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##face_value", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##deal_id", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##trade_type", "rai1ViHti3Z8WSmhfgGYI$$eLZdb7AM9s9sq10zWpPnu##reval_date", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##maturity_date", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##settlement_date", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##counterparty_name", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##portfolio_name", "imCtQTrot8B9LEd0enMLM$$DA1GXhNZxw_ADxTklfSTS##trader_name" ],
+        "allIn0" : null,
+        "whereClause" : null,
+        "headAlias" : "trade_file_1"
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.28&projectSubscriptionProjectId=12654&path=gems/Join",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "z_mx0QOi-tiGKc9NLO7fA$$NswaoJQ_eudbT9LNmFu22" : {
+      "id" : "z_mx0QOi-tiGKc9NLO7fA$$NswaoJQ_eudbT9LNmFu22",
+      "component" : "Join",
+      "metadata" : {
+        "label" : "join_by_security_id",
+        "slug" : "join_by_security_id",
+        "x" : 620,
+        "y" : 320,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv",
+          "slug" : "combined_trade_file",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "location",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "counterparty_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "face_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trader_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "settlement_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "buy_sell",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "Qm1KVSYHa3XXFI3VLVB7a$$4G5yagR5qr2bfxrj45I0u",
+          "slug" : "securities_list",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "security_id",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "start_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "issuer_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "Xl58KsjP79IfLubZtLeWn$$ltD_ike_v2XWkuPh2DJ8P",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "conditions" : [ {
+          "alias" : "securities_list",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "securities_list.security_id = combined_trade_file.security_id"
+          },
+          "joinType" : "left_outer"
+        } ],
+        "expressions" : [ {
+          "target" : "deal_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.deal_id"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "security_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.security_id"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "currency",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.currency"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "portfolio_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.portfolio_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "location",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.location"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "counterparty_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.counterparty_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "face_value",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.face_value"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "trader_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.trader_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "trade_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.trade_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "settlement_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.settlement_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "maturity_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.maturity_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "buy_sell",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.buy_sell"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "trade_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.trade_type"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "reval_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.reval_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "reval_value",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "combined_trade_file.reval_value"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "security_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "securities_list.security_name"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "start_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "securities_list.start_date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "issuer_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "securities_list.issuer_type"
+          },
+          "description" : "",
+          "_row_id" : null
+        } ],
+        "hints" : [ {
+          "id" : "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv",
+          "alias" : "combined_trade_file",
+          "hintType" : "none",
+          "propagateColumns" : false
+        }, {
+          "id" : "Qm1KVSYHa3XXFI3VLVB7a$$4G5yagR5qr2bfxrj45I0u",
+          "alias" : "securities_list",
+          "hintType" : "none",
+          "propagateColumns" : false
+        } ],
+        "allIn1" : null,
+        "activeTab" : "conditions",
+        "columnsSelector" : [ "Qm1KVSYHa3XXFI3VLVB7a$$4G5yagR5qr2bfxrj45I0u##security_id", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##security_id", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##counterparty_name", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##location", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##trader_name", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##maturity_date", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##trade_type", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##face_value", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##buy_sell", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##reval_date", "Qm1KVSYHa3XXFI3VLVB7a$$4G5yagR5qr2bfxrj45I0u##start_date", "Qm1KVSYHa3XXFI3VLVB7a$$4G5yagR5qr2bfxrj45I0u##security_name", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##reval_value", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##trade_date", "Qm1KVSYHa3XXFI3VLVB7a$$4G5yagR5qr2bfxrj45I0u##issuer_type", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##portfolio_name", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##security_id", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##settlement_date", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##deal_id", "CtLlIpXLzKF-E5t7JHuvC$$xIYLgzapOFqFYb2d3_WQv##currency" ],
+        "allIn0" : null,
+        "whereClause" : {
+          "format" : "sql",
+          "expression" : "combined_trade_file.trade_type in ('Bond', 'Repo')"
+        },
+        "headAlias" : "combined_trade_file"
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.28&projectSubscriptionProjectId=12654&path=gems/Join",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "jPUvV2ExXOxE580rHEMJl$$Ug0ar8ydbK6bwXjqsr6bv" : {
+      "id" : "jPUvV2ExXOxE580rHEMJl$$Ug0ar8ydbK6bwXjqsr6bv",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "securities_list",
+        "slug" : "securities_list",
+        "x" : 420,
+        "y" : 420,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "u4L-prD4PUEF-AUzrrapI$$8WHJRNuHak7KG2YqrGx5b",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/L1_securities_list"
+      }
+    },
+    "RImhSR6SBVcZxwsoGARqR$$SAFFipRacYAzm_xXSyEWp" : {
+      "id" : "RImhSR6SBVcZxwsoGARqR$$SAFFipRacYAzm_xXSyEWp",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "PortfolioToGLTable",
+        "slug" : "PortfolioToGLTable",
+        "x" : 20,
+        "y" : -100,
+        "phase" : -1,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "ZWzGel4cr7V1ZR3yxSXrV$$mAVctoWuBcvqZQn6a2rCl",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/Portfolio_to_GL"
+      }
+    },
+    "tPylE7pb" : {
+      "id" : "tPylE7pb",
+      "component" : "Aggregate",
+      "metadata" : {
+        "label" : "trade_file_2_enriched",
+        "slug" : "trade_file_2_enriched",
+        "x" : 220,
+        "y" : 320,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "eXCJT9v8",
+          "slug" : "trade_file_2_1",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "Tt5CGY6L",
+          "slug" : "out",
+          "dataExplorerProps" : {
+            "filter" : {
+              "type" : "Composite",
+              "op" : {
+                "type" : "AND"
+              },
+              "filters" : [ ]
+            },
+            "sorts" : [ {
+              "type" : "Simple",
+              "exp" : {
+                "type" : "Field",
+                "value" : "DEAL_ID"
+              },
+              "order" : {
+                "type" : "Asc"
+              }
+            } ]
+          }
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "allIns" : false,
+        "doPivot" : false,
+        "aggregate" : [ {
+          "target" : "security_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "first(security_id)"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "currency",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "first(currency)"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "portfolio_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "first(portfolio_name)"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "reval_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "MAX(reval_date)"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "reval_value",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "first(reval_value)"
+          },
+          "description" : "",
+          "_row_id" : null
+        } ],
+        "allowSelection" : true,
+        "pivotColumn" : null,
+        "pivotValues" : [ ],
+        "activeTab" : "groupBy",
+        "columnsSelector" : [ "eXCJT9v8##deal_id", "eXCJT9v8##portfolio_name", "eXCJT9v8##reval_value", "eXCJT9v8##reval_date", "eXCJT9v8##currency", "eXCJT9v8##security_id" ],
+        "groupBy" : [ {
+          "target" : "DEAL_ID",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "DEAL_ID"
+          },
+          "description" : "",
+          "_row_id" : null
+        } ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.28&projectSubscriptionProjectId=12654&path=gems/Aggregate",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "2wl_stVlZFaD2vObu_6SR$$UuYH_NgVQTYPVc4X39BDf" : {
+      "id" : "2wl_stVlZFaD2vObu_6SR$$UuYH_NgVQTYPVc4X39BDf",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "reformatted_data",
+        "slug" : "reformatted_data",
+        "x" : 780,
+        "y" : 320,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Reformats the input data, selecting specific columns and performing lookups to derive additional information.",
+        "autoUpdateComment" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "location",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "counterparty_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "face_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trader_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "settlement_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "buy_sell",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "start_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "issuer_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "XhUmJtZFWLHFF83Df8htl$$QJGemYvyJgIkl83uj8JqT",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "importLanguage" : "${$.workflow.metainfo.frontEndLanguage}",
+        "expressions" : [ {
+          "target" : "deal_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "deal_id"
+          },
+          "description" : ""
+        }, {
+          "target" : "security_id",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "security_id"
+          },
+          "description" : ""
+        }, {
+          "target" : "currency",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "currency"
+          },
+          "description" : ""
+        }, {
+          "target" : "portfolio_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "portfolio_name"
+          },
+          "description" : ""
+        }, {
+          "target" : "location",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "location"
+          },
+          "description" : ""
+        }, {
+          "target" : "counterparty_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "counterparty_name"
+          },
+          "description" : ""
+        }, {
+          "target" : "face_value",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "face_value"
+          },
+          "description" : ""
+        }, {
+          "target" : "trader_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trader_name"
+          },
+          "description" : ""
+        }, {
+          "target" : "trade_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_date"
+          },
+          "description" : ""
+        }, {
+          "target" : "settlement_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "settlement_date"
+          },
+          "description" : ""
+        }, {
+          "target" : "maturity_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "maturity_date"
+          },
+          "description" : ""
+        }, {
+          "target" : "buy_sell",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "buy_sell"
+          },
+          "description" : ""
+        }, {
+          "target" : "trade_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "trade_type"
+          },
+          "description" : ""
+        }, {
+          "target" : "reval_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "reval_date"
+          },
+          "description" : ""
+        }, {
+          "target" : "reval_value",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "reval_value"
+          },
+          "description" : ""
+        }, {
+          "target" : "security_name",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "security_name"
+          },
+          "description" : ""
+        }, {
+          "target" : "start_date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "start_date"
+          },
+          "description" : ""
+        }, {
+          "target" : "issuer_type",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "issuer_type"
+          },
+          "description" : ""
+        }, {
+          "target" : "GL_Level_1",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "portfolio_to_GL(portfolio_name)['GL_Level_1']"
+          },
+          "description" : ""
+        }, {
+          "target" : "GL_Level_2",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "portfolio_to_GL(portfolio_name)['GL_Level_2']"
+          },
+          "description" : ""
+        }, {
+          "target" : "GL_Level_3",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "portfolio_to_GL(portfolio_name)['GL_Level_3']"
+          },
+          "description" : ""
+        } ],
+        "importString" : "",
+        "activeTab" : "expressions",
+        "columnsSelector" : [ "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##counterparty_name", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##trade_date", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##maturity_date", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##security_name", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##issuer_type", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##buy_sell", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##security_id", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##currency", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##trade_type", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##deal_id", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##location", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##face_value", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##start_date", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##settlement_date", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##reval_value", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##reval_date", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##portfolio_name", "QY509a3B9a2Vb0jcXZJgD$$l2YTyXV8djlNWaVJkDP-N##trader_name" ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.28&projectSubscriptionProjectId=12654&path=gems/Reformat",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "ZRcZG0MyhO5W4-ekUnXSt$$IoR0P5Y0JeK4FD4iJqcnL" : {
+      "id" : "ZRcZG0MyhO5W4-ekUnXSt$$IoR0P5Y0JeK4FD4iJqcnL",
+      "component" : "AddRule",
+      "metadata" : {
+        "label" : "apply_rules",
+        "slug" : "apply_rules",
+        "x" : 940,
+        "y" : 320,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Applies a set of rules to the input data, generating additional columns based on the rules. The rules include parsing maturity dates, determining default locations, defaulting GL level 1, GL level 2, and GL level 3, and parsing coupon rates.",
+        "autoUpdateComment" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "1w8zoEK65GfeM3deqPpGD$$4TENEvt_r6oeZDQptxI4A",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "location",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "counterparty_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "face_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trader_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "settlement_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "buy_sell",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "start_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "issuer_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_1",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The first level of the General Ledger account",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_2",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Second level of the General Ledger account hierarchy",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_3",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The third level of the General Ledger account code",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "lKCWyVb9xHpoU-YFDWQBI$$Js59nfM838JuESFDnCtLo",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "importLanguage" : "sql",
+        "importString" : "",
+        "transformations" : [ {
+          "AddRule" : {
+            "expression" : {
+              "format" : "sql",
+              "expression" : "Rule1_ParseMaturityDate()"
+            },
+            "param_errors" : [ {
+              "paramName" : "maturity_date",
+              "hasError" : false
+            } ]
+          },
+          "MissingColumn" : {
+            "sourceColumn" : "",
+            "defaultValue" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          },
+          "DropColumn" : {
+            "sourceColumn" : ""
+          },
+          "kind" : "AddRule",
+          "RenameColumn" : {
+            "sourceColumn" : "",
+            "targetColumn" : ""
+          },
+          "AddReplaceColumn" : {
+            "sourceColumn" : "",
+            "expression" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          }
+        }, {
+          "AddRule" : {
+            "expression" : {
+              "format" : "sql",
+              "expression" : "Rule2_DefaultLocation()"
+            },
+            "param_errors" : [ {
+              "paramName" : "location",
+              "hasError" : false
+            } ]
+          },
+          "MissingColumn" : {
+            "sourceColumn" : "",
+            "defaultValue" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          },
+          "DropColumn" : {
+            "sourceColumn" : ""
+          },
+          "kind" : "AddRule",
+          "RenameColumn" : {
+            "sourceColumn" : "",
+            "targetColumn" : ""
+          },
+          "AddReplaceColumn" : {
+            "sourceColumn" : "",
+            "expression" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          }
+        }, {
+          "AddRule" : {
+            "expression" : {
+              "format" : "sql",
+              "expression" : "Rule3_DefaultGL_Level_1()"
+            },
+            "param_errors" : [ {
+              "paramName" : "GL_Level_1",
+              "hasError" : false
+            } ]
+          },
+          "MissingColumn" : {
+            "sourceColumn" : "",
+            "defaultValue" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          },
+          "DropColumn" : {
+            "sourceColumn" : ""
+          },
+          "kind" : "AddRule",
+          "RenameColumn" : {
+            "sourceColumn" : "",
+            "targetColumn" : ""
+          },
+          "AddReplaceColumn" : {
+            "sourceColumn" : "",
+            "expression" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          }
+        }, {
+          "AddRule" : {
+            "expression" : {
+              "format" : "sql",
+              "expression" : "Rule4_DefaultGL_Level_2()"
+            },
+            "param_errors" : [ {
+              "paramName" : "GL_Level_2",
+              "hasError" : false
+            } ]
+          },
+          "MissingColumn" : {
+            "sourceColumn" : "",
+            "defaultValue" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          },
+          "DropColumn" : {
+            "sourceColumn" : ""
+          },
+          "kind" : "AddRule",
+          "RenameColumn" : {
+            "sourceColumn" : "",
+            "targetColumn" : ""
+          },
+          "AddReplaceColumn" : {
+            "sourceColumn" : "",
+            "expression" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          }
+        }, {
+          "AddRule" : {
+            "expression" : {
+              "format" : "sql",
+              "expression" : "Rule5_DefaultGL_Level_3()"
+            },
+            "param_errors" : [ {
+              "paramName" : "GL_Level_3",
+              "hasError" : false
+            } ]
+          },
+          "MissingColumn" : {
+            "sourceColumn" : "",
+            "defaultValue" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          },
+          "DropColumn" : {
+            "sourceColumn" : ""
+          },
+          "kind" : "AddRule",
+          "RenameColumn" : {
+            "sourceColumn" : "",
+            "targetColumn" : ""
+          },
+          "AddReplaceColumn" : {
+            "sourceColumn" : "",
+            "expression" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          }
+        }, {
+          "AddRule" : {
+            "expression" : {
+              "format" : "sql",
+              "expression" : "Rule6_ParseCouponRate()"
+            },
+            "param_errors" : [ {
+              "paramName" : "security_name",
+              "hasError" : false
+            } ]
+          },
+          "MissingColumn" : {
+            "sourceColumn" : "",
+            "defaultValue" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          },
+          "DropColumn" : {
+            "sourceColumn" : ""
+          },
+          "kind" : "AddRule",
+          "RenameColumn" : {
+            "sourceColumn" : "",
+            "targetColumn" : ""
+          },
+          "AddReplaceColumn" : {
+            "sourceColumn" : "",
+            "expression" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          }
+        } ],
+        "activeTab" : "transformations",
+        "columnsSelector" : [ ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=https://github.com/natetongwong/ruleset_TreasuryStockAvailability&subPath=/&tag=Ruleset_TreasuryStockAvailability/1.4&projectSubscriptionProjectId=27998&path=gems/AddRule",
+        "projectName" : "Ruleset_TreasuryStockAvailability"
+      }
+    },
+    "8NLq8ywuOZ2r0NMFIx94I$$cqoPXOQ9IUuZlWjEfyOLL" : {
+      "id" : "8NLq8ywuOZ2r0NMFIx94I$$cqoPXOQ9IUuZlWjEfyOLL",
+      "component" : "Lookup",
+      "metadata" : {
+        "label" : "create_portfolio_to_gl_lookup",
+        "slug" : "create_portfolio_to_gl_lookup",
+        "x" : 220,
+        "y" : -100,
+        "phase" : -1,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "3AwywKP1SDq4_M2u7bqY2$$f1AFK8sg3gLf_c6i0s8HG",
+          "slug" : "L1_Portfolio_to_GL",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The name of the portfolio",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "location",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The location associated with the portfolio",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_1",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The first level of the General Ledger account",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_2",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Second level of the General Ledger account hierarchy",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_3",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The third level of the General Ledger account code",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "isRange" : false,
+        "processName" : "portfolio_to_GL",
+        "keyColumns" : [ "portfolio_name" ],
+        "valueColumns" : [ "location", "GL_Level_1", "GL_Level_2", "GL_Level_3" ]
+      }
+    },
+    "qQoh5EuKLAl-pdvMgqt7U$$LzUejwQlHoHg4iTPFUB7N" : {
+      "id" : "qQoh5EuKLAl-pdvMgqt7U$$LzUejwQlHoHg4iTPFUB7N",
+      "component" : "Target",
+      "metadata" : {
+        "label" : "L1_bronze_enriched_trade_file_1",
+        "slug" : "L1_bronze_enriched_trade_file_1",
+        "x" : 1100,
+        "y" : 320,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "F4GcbGO9Q5_y5j07Hrt-i$$KvSQn72HkvOoxsiaHP7tD",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "deal_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_id",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "currency",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "portfolio_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "location",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "counterparty_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "face_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trader_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "settlement_date",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "maturity_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "buy_sell",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "trade_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "reval_value",
+              "type" : "integer",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "security_name",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "start_date",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "issuer_type",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_1",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_2",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "GL_Level_3",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "coupon_rate",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/silver_enriched_trade_file_1"
+      }
+    },
+    "dZfiAscbcg6Md7vmBkcmk$$YYKQWZr0APxMP5ZMNPISJ" : {
+      "id" : "dZfiAscbcg6Md7vmBkcmk$$YYKQWZr0APxMP5ZMNPISJ",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "trade_file_2",
+        "slug" : "trade_file_2",
+        "x" : 20,
+        "y" : 320,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "ZB8i1vbOgomdOHFoE_WuB$$UPPhtsaV-aTEFgEmocCeB",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/L1_trade_file_2"
+      }
+    },
+    "yIXV9EKd_WZqK6LGK6VAj$$Huy8EqoPIamxKk4QJYKqL" : {
+      "id" : "yIXV9EKd_WZqK6LGK6VAj$$Huy8EqoPIamxKk4QJYKqL",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "trade_file_1",
+        "slug" : "trade_file_1",
+        "x" : 20,
+        "y" : 120,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "I6XOrJRWcoHd82HjGyx0z$$iom5RJSrt6MTESLgfZLS9",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "datasets/L1_trade_file_1"
+      }
+    }
+  },
+  "ports" : {
+    "inputs" : [ ],
+    "outputs" : [ ],
+    "selectedInputFields" : [ ],
+    "isCustomOutputSchema" : false,
+    "autoUpdateOnRun" : false
+  }
+}

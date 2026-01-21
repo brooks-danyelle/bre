@@ -1,0 +1,39 @@
+version: 1
+schema:
+  type: struct
+  fields:
+  - name: portfolio_name
+    type: string
+    nullable: true
+    metadata:
+      description: The name of the portfolio
+      mappings: []
+      tags: []
+  - name: location
+    type: string
+    nullable: true
+    metadata:
+      description: The location associated with the portfolio
+      mappings: []
+      tags: []
+  - name: GL_Level_1
+    type: string
+    nullable: true
+    metadata:
+      description: The first level of the General Ledger account
+      mappings: []
+      tags: []
+  - name: GL_Level_2
+    type: string
+    nullable: true
+    metadata:
+      description: Second level of the General Ledger account hierarchy
+      mappings: []
+      tags: []
+  - name: GL_Level_3
+    type: string
+    nullable: true
+    metadata:
+      description: The third level of the General Ledger account code
+      mappings: []
+      tags: []
