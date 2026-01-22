@@ -1,0 +1,985 @@
+{
+  "metainfo" : {
+    "migrationVersions" : {
+      "gemBuilderVersion" : "v1",
+      "unitTestNullDataMigrated" : true
+    },
+    "functions" : {
+      "businessRules" : {
+        "rules" : [ ],
+        "sharedRules" : [ ]
+      }
+    },
+    "codeGenConfiguration" : {
+      "editableConfig" : true,
+      "plibVersion" : {
+        "mavenVersion" : "8.16.1",
+        "pyPiVersion" : "2.1.9"
+      },
+      "sparkConfigJinjaEnabled" : true,
+      "workflowMode" : "batch"
+    },
+    "id" : "1",
+    "uri" : "pipelines/packaged_bree",
+    "sourceSuggestions" : [ ],
+    "pipelineSettingsInfo" : {
+      "applicationName" : "packaged_bree",
+      "hasApplication" : true,
+      "isFunctionsPackageDirDefined" : true,
+      "isNullValuesInUnitTestsEnabled" : true,
+      "sparkConfigOptions" : {
+        "disableSparkCreationTimeConfigGeneration" : true
+      }
+    },
+    "language" : "python",
+    "fabricId" : "25374",
+    "frontEndLanguage" : "sql",
+    "mode" : "batch",
+    "udfs" : {
+      "language" : "python",
+      "udfs" : [ ],
+      "functionPackageName" : "brooksdanyelleprophecyioteam.packagebreexample.functions",
+      "sharedFunctionPackageNames" : [ "prophecy.spark_basic.functions", "prophecy.warehouse.functions", "brooksdanyelleprophecyioteam.sp500breexample.functions" ]
+    },
+    "udafs" : {
+      "language" : "python",
+      "code" : ""
+    },
+    "configuration" : {
+      "common" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "oldCommon" : {
+        "type" : "record",
+        "fields" : [ ]
+      },
+      "fabrics" : { },
+      "instances" : { },
+      "selected" : "default",
+      "nonEditable" : [ ],
+      "isSubscribedPipelineWithPipelineConfigs" : false
+    },
+    "sparkConf" : [ {
+      "name" : "spark.default.parallelism",
+      "value" : "4"
+    }, {
+      "name" : "spark.sql.legacy.allowUntypedScalaUDF",
+      "value" : "true"
+    } ],
+    "hadoopConf" : [ ],
+    "codeMode" : "sparse",
+    "buildSystem" : "maven",
+    "externalDependencies" : [ ],
+    "dependentProjectExternalDependencies" : [ {
+      "projectUID" : "12654",
+      "projectName" : "ProphecySparkBasicsPython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "12655",
+      "projectName" : "ProphecyWarehousePython",
+      "externalDependencies" : [ ]
+    }, {
+      "projectUID" : "146190",
+      "projectName" : "sp500_bre_example",
+      "externalDependencies" : [ {
+        "type" : "plibMaven",
+        "modifiedAt" : "2026-01-22T20:19:01.225108Z",
+        "name" : "plibMaven",
+        "version" : "8.16.1",
+        "id" : "1945504022",
+        "createdAt" : "2026-01-22T20:19:01.225108Z"
+      }, {
+        "type" : "plibPypi",
+        "modifiedAt" : "2026-01-22T20:19:01.225108Z",
+        "name" : "plibPypi",
+        "version" : "2.1.9",
+        "id" : "382253381",
+        "createdAt" : "2026-01-22T20:19:01.225108Z"
+      } ]
+    } ],
+    "isImported" : false,
+    "interimMode" : "Full",
+    "interimModeEnabled" : true,
+    "visualCodeInterimMode" : "Disabled",
+    "recordsLimit" : {
+      "enabled" : false,
+      "value" : 1000
+    },
+    "topLevelPackage" : "packaged_bree",
+    "configTopLevelPackage" : "packaged_bree",
+    "configurationVersion" : "v2"
+  },
+  "connections" : [ {
+    "id" : "yT2erjBMf9ccD3Dqv9TxQ$$uQmvhPxzRHXCZ5KH0gOxI",
+    "source" : "oM07K_gPhgTeiPm-lXWFH$$tMfJESWLRHVgaVQNi793A",
+    "sourcePort" : "XWquTk3gemtOtsY-BmHhw$$B1mKc_Dw_rtpYgp2TLzNH",
+    "target" : "1BBGkzT9dl-DMSHQNXm-B$$9LDjk909KL8s2iphEXBiZ",
+    "targetPort" : "RgyuBUH7WTPIjNjYd22Kf$$ZRZ4diQmvYRzX4zGX6OUk"
+  }, {
+    "id" : "udVfHoCB-rMKoEgVZYZrw$$wlY9DiT0RTVeaPeJRDq30",
+    "source" : "NVQnYLJR0ZNOO7klmgymL",
+    "sourcePort" : "W8kyyqKqJER8YMkS4hst3",
+    "target" : "1BBGkzT9dl-DMSHQNXm-B$$9LDjk909KL8s2iphEXBiZ",
+    "targetPort" : "0pCyvVOsfNaeY85Wbn2A2$$dNauK13KvhEIWPSs7aK1_"
+  }, {
+    "id" : "rybe7asThs4rPNTCRHjkA$$R59rT9N67YBzkrKQDCh3Z",
+    "source" : "1BBGkzT9dl-DMSHQNXm-B$$9LDjk909KL8s2iphEXBiZ",
+    "sourcePort" : "hx44Q4nVY6jeE6_Ttgrai$$svnFKux48s3wca4ijeB3I",
+    "target" : "8oZGb4F59yUYI3_XXfXzj$$3y96_rdqammu0NMv6FCvX",
+    "targetPort" : "2-tEdmU53s2BAhxzbF0Uw$$uB7e_3fuGotuPcH0-C6dz"
+  } ],
+  "processes" : {
+    "oM07K_gPhgTeiPm-lXWFH$$tMfJESWLRHVgaVQNi793A" : {
+      "id" : "oM07K_gPhgTeiPm-lXWFH$$tMfJESWLRHVgaVQNi793A",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "finance_silver_sp_500_stock_daily",
+        "slug" : "finance_silver_sp_500_stock_daily",
+        "x" : -420,
+        "y" : -280,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "XWquTk3gemtOtsY-BmHhw$$B1mKc_Dw_rtpYgp2TLzNH",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "gitUri=https://github.com/brooks-danyelle/sp500_bre&subPath=/&tag=sp500_bre_example/0.0.2&projectSubscriptionProjectId=146190&path=datasets/finance_silver_sp_500_stock_daily"
+      }
+    },
+    "NVQnYLJR0ZNOO7klmgymL" : {
+      "id" : "NVQnYLJR0ZNOO7klmgymL",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "finance_sp_500_companies",
+        "slug" : "finance_sp_500_companies",
+        "x" : -360,
+        "y" : -20,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "W8kyyqKqJER8YMkS4hst3",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "datasetId" : "gitUri=https://github.com/brooks-danyelle/sp500_bre&subPath=/&tag=sp500_bre_example/0.0.2&projectSubscriptionProjectId=146190&path=datasets/finance_sp_500_companies"
+      }
+    },
+    "1BBGkzT9dl-DMSHQNXm-B$$9LDjk909KL8s2iphEXBiZ" : {
+      "id" : "1BBGkzT9dl-DMSHQNXm-B$$9LDjk909KL8s2iphEXBiZ",
+      "component" : "Join",
+      "metadata" : {
+        "label" : "by_symbol",
+        "slug" : "by_symbol",
+        "x" : -160,
+        "y" : -80,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "RgyuBUH7WTPIjNjYd22Kf$$ZRZ4diQmvYRzX4zGX6OUk",
+          "slug" : "finance_silver_sp_500_stock_daily",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The trading day for the stock data, formatted as YYYY-MM-DD.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "symbol",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The ticker symbol representing the specific stock.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The price at which the stock started trading on the given day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "high",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The highest price reached by the stock during the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "low",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The lowest price reached by the stock during the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "close",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The final trading price of the stock at the end of the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "adj_close",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The closing price of the stock adjusted for dividends and splits, reflecting the true value for investors.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "volume",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The total number of shares traded during the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "ingested_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The timestamp when the stock data was recorded into the system.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        }, {
+          "id" : "0pCyvVOsfNaeY85Wbn2A2$$dNauK13KvhEIWPSs7aK1_",
+          "slug" : "finance_sp_500_companies",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "Exchange",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Stock exchange where the company is listed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Symbol",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Ticker symbol used to identify the company on the stock exchange.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Shortname",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Abbreviated name of the company for quick reference.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Longname",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Full legal name of the company.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Sector",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Industry sector to which the company belongs.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Industry",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The business industry in which the company operates.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Currentprice",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The latest trading price of the company's stock.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Marketcap",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The total market value of the company's outstanding shares.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Ebitda",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The company's earnings before interest, taxes, depreciation, and amortization, reflecting operational profitability.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Revenuegrowth",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The rate at which the company's revenue is increasing or decreasing over time.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "City",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "City where the company's headquarters is located.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "State",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "State or region of the company's headquarters.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Country where the company is based.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Fulltimeemployees",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total number of full-time employees working at the company.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Longbusinesssummary",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Detailed description of the company's business operations and activities.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Weight",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Proportion of the company's representation in the S&P 500 index.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "hx44Q4nVY6jeE6_Ttgrai$$svnFKux48s3wca4ijeB3I",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "conditions" : [ {
+          "alias" : "finance_sp_500_companies",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "(finance_silver_sp_500_stock_daily.symbol = finance_sp_500_companies.Symbol)"
+          },
+          "joinType" : "inner"
+        } ],
+        "expressions" : [ {
+          "target" : "Exchange",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Exchange"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Shortname",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Shortname"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Longname",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Longname"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Sector",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Sector"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Industry",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Industry"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Currentprice",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Currentprice"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Marketcap",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Marketcap"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Ebitda",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Ebitda"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Revenuegrowth",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Revenuegrowth"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "City",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.City"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "State",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.State"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Country",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Country"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Fulltimeemployees",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Fulltimeemployees"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Longbusinesssummary",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Longbusinesssummary"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "Weight",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_sp_500_companies.Weight"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "high",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.high"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "adj_close",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.adj_close"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "open",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.open"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "volume",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.volume"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "low",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.low"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "symbol",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.symbol"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "date",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.date"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "close",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.close"
+          },
+          "description" : "",
+          "_row_id" : null
+        }, {
+          "target" : "ingested_at",
+          "expression" : {
+            "format" : "sql",
+            "expression" : "finance_silver_sp_500_stock_daily.ingested_at"
+          },
+          "description" : "",
+          "_row_id" : null
+        } ],
+        "hints" : [ {
+          "id" : "RgyuBUH7WTPIjNjYd22Kf$$ZRZ4diQmvYRzX4zGX6OUk",
+          "alias" : "finance_silver_sp_500_stock_daily",
+          "hintType" : "none",
+          "propagateColumns" : false
+        }, {
+          "id" : "0pCyvVOsfNaeY85Wbn2A2$$dNauK13KvhEIWPSs7aK1_",
+          "alias" : "finance_sp_500_companies",
+          "hintType" : "none",
+          "propagateColumns" : false
+        } ],
+        "allIn1" : null,
+        "activeTab" : "conditions",
+        "columnsSelector" : [ ],
+        "allIn0" : null,
+        "whereClause" : null,
+        "headAlias" : "finance_silver_sp_500_stock_daily"
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.54&projectSubscriptionProjectId=12654&path=gems/Join",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    },
+    "8oZGb4F59yUYI3_XXfXzj$$3y96_rdqammu0NMv6FCvX" : {
+      "id" : "8oZGb4F59yUYI3_XXfXzj$$3y96_rdqammu0NMv6FCvX",
+      "component" : "SchemaTransform",
+      "metadata" : {
+        "label" : "apply_tech_subsector_class",
+        "slug" : "apply_tech_subsector_class",
+        "x" : -20,
+        "y" : -80,
+        "phase" : 0,
+        "cache" : false,
+        "detailedStats" : false,
+        "isImported" : false,
+        "comment" : "Assigns a technology subsector classification to each record, supporting improved segmentation and targeted business strategies.",
+        "autoUpdateComment" : true,
+        "dataPreview" : false,
+        "showRecordsCount" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "2-tEdmU53s2BAhxzbF0Uw$$uB7e_3fuGotuPcH0-C6dz",
+          "slug" : "in0",
+          "schema" : {
+            "type" : "struct",
+            "fields" : [ {
+              "name" : "Exchange",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Stock exchange where the company is listed.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Shortname",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Abbreviated name of the company for quick reference.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Longname",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Full legal name of the company.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Sector",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Industry sector to which the company belongs.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Industry",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The business industry in which the company operates.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Currentprice",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The latest trading price of the company's stock.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Marketcap",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The total market value of the company's outstanding shares.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Ebitda",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The company's earnings before interest, taxes, depreciation, and amortization, reflecting operational profitability.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Revenuegrowth",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The rate at which the company's revenue is increasing or decreasing over time.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "City",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "City where the company's headquarters is located.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "State",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "State or region of the company's headquarters.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Country",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Country where the company is based.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Fulltimeemployees",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Total number of full-time employees working at the company.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Longbusinesssummary",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Detailed description of the company's business operations and activities.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "Weight",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "Proportion of the company's representation in the S&P 500 index.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "high",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The highest price reached by the stock during the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "adj_close",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The closing price of the stock adjusted for dividends and splits, reflecting the true value for investors.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "open",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The price at which the stock started trading on the given day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "volume",
+              "type" : "long",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The total number of shares traded during the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "low",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The lowest price reached by the stock during the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "symbol",
+              "type" : "string",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The ticker symbol representing the specific stock.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "date",
+              "type" : "date",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The trading day for the stock data, formatted as YYYY-MM-DD.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "close",
+              "type" : "double",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The final trading price of the stock at the end of the trading day.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            }, {
+              "name" : "ingested_at",
+              "type" : "timestamp",
+              "nullable" : true,
+              "metadata" : {
+                "description" : "The timestamp when the stock data was recorded into the system.",
+                "mappings" : [ ],
+                "tags" : [ ]
+              }
+            } ]
+          },
+          "isStreaming" : false
+        } ],
+        "outputs" : [ {
+          "id" : "VtIb-Q0FFttQw4-zLbD5F$$n8SsqLdwvAgV0rSkL6vjd",
+          "slug" : "out"
+        } ],
+        "selectedInputFields" : [ ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "properties" : {
+        "importLanguage" : "sql",
+        "importString" : "",
+        "transformations" : [ {
+          "AddRule" : {
+            "expression" : {
+              "format" : "sql",
+              "expression" : "tech_subsector_class()"
+            },
+            "param_errors" : [ {
+              "paramName" : "Sector",
+              "hasError" : false
+            }, {
+              "paramName" : "Industry",
+              "hasError" : false
+            } ]
+          },
+          "MissingColumn" : {
+            "sourceColumn" : "",
+            "defaultValue" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          },
+          "DropColumn" : {
+            "sourceColumn" : ""
+          },
+          "kind" : "AddRule",
+          "RenameColumn" : {
+            "sourceColumn" : "",
+            "targetColumn" : ""
+          },
+          "AddReplaceColumn" : {
+            "sourceColumn" : "",
+            "expression" : {
+              "expression" : "",
+              "format" : "python"
+            }
+          }
+        } ],
+        "activeTab" : "transformations",
+        "columnsSelector" : [ ]
+      },
+      "componentInfo" : {
+        "gemId" : "gitUri=http://gitserver:3000/DxEheDCJ_team_5751/DxEheDCJ_project_12654.git&subPath=&tag=0.2.54&projectSubscriptionProjectId=12654&path=gems/SchemaTransform",
+        "projectName" : "ProphecySparkBasicsPython"
+      }
+    }
+  },
+  "ports" : {
+    "inputs" : [ ],
+    "outputs" : [ ],
+    "selectedInputFields" : [ ],
+    "isCustomOutputSchema" : false,
+    "autoUpdateOnRun" : false
+  }
+}
