@@ -23,7 +23,7 @@
       "hasApplication" : true
     },
     "language" : "python",
-    "fabricId" : "17611",
+    "fabricId" : "14277",
     "frontEndLanguage" : "sql",
     "mode" : "batch",
     "udfs" : {

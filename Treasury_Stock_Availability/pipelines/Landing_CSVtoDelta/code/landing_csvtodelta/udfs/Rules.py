@@ -5,7 +5,7 @@ from prophecy.utils import *
 
 @execute_rule
 def Rule1_ParseMaturityDate(maturity_date: Column=lambda: col("maturity_date")):
-    return when(maturity_date.isNull(), substring(col("security_name"), - 4, 4))\
+    return when(maturity_date.isNull(), substring(col("security_name"), -4, 4))\
         .otherwise(maturity_date)\
         .alias("maturity_date")
 
@@ -28,7 +28,7 @@ def Rule5_DefaultGL_Level_3(gl_level_3: Column=lambda: col("GL_Level_3")):
 @execute_rule
 def Rule6_ParseCouponRate(security_name: Column=lambda: col("security_name")):
     return when(
-          security_name.like("%\\%%"),
+          security_name.like("%\\%%"), 
           concat(expr("substring(security_name, (locate('%', security_name) - 4), 4)"), lit("%"))
         )\
         .otherwise(lit(None))\
